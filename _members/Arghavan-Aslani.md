@@ -3,6 +3,7 @@ name: Arghavan Aslani
 image: images/ArghavanAslani.jpg
 role: ra
 group: alum
+current_position: Master student at Université Paris Cité and Sorbonne Université
 aliases:
   - Arghavan
   - Aslani

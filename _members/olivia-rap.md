@@ -2,6 +2,8 @@
 name: Olivia Rapp
 image: images/OliviaRapp.jpg
 role: msc
+group: alum
+# current_position: PhD student at Rheinisch-Westfälische Technische Hochschule (RWTH) Aachen
 aliases:
   - O. Rapp
   - O Rapp

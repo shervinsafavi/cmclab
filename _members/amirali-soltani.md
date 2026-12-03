@@ -3,6 +3,7 @@ name: Amirali Soltani
 image: images/AmiraliSoltani.jpg
 role: ra
 group: alum
+current_position: PhD student at University of Delaware
 aliases:
   - A. Soltani
   - A Soltani

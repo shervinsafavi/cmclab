@@ -3,6 +3,7 @@ name: Jingjing Zhang
 image: images/JingjingZhang.jpg
 role: msc
 group: alum
+current_position: PhD student at Ruhr-University Bochum
 aliases:
   - Jingjing
 ---
