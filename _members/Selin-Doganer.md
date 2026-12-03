@@ -3,6 +3,7 @@ name: Selin Doğaner
 image: images/SelinDoganer.png
 role: msc
 group: alum
+current_position: Research assistant at MPI for Biological Cybernetics
 aliases:
   - selin
   - Doganer

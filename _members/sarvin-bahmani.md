@@ -3,6 +3,7 @@ name: Rezvan Bahmani
 image: images/SarvinBahmani.jpg
 role: ra
 group: alum
+current_position: PhD student at University of Liverpool
 aliases:
   - Sarvin
 links:
