@@ -3,6 +3,7 @@ name: Hang Yin
 image: images/HangYin.jpg
 role: ra
 group: alum
+current_position: Research assistant at Analysis of Microscopic BIOMedical Images (AMBIOM), Leibniz-Institut für Analytische Wissenschaften, Dortmund
 aliases:
   - Hang
 ---
