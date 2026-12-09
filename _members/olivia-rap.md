@@ -3,7 +3,7 @@ name: Olivia Rapp
 image: images/OliviaRapp.jpg
 role: msc
 group: alum
-# current_position: PhD student at Rheinisch-Westfälische Technische Hochschule (RWTH) Aachen
+current_position: Psychotherapist in training at AAP (Akademie für Allgemeine Psychotherapie), Dresden
 aliases:
   - O. Rapp
   - O Rapp
